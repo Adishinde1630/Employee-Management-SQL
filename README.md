@@ -9,5 +9,4 @@ Included files
 Usage
 - Open `EmployeeProjectSQL.sql` in SQL Server Management Studio (SSMS) or run with `sqlcmd` against a SQL Server instance.
 
-Notes
-- Files were added from the local workspace and pushed to `origin/main`.
+
